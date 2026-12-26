@@ -1,21 +1,41 @@
 # Blinkit-Analysis
-Blinkit Data Analysis Project
+Blinkit Data Analysis Dashboard
 
 Project Overview
 
-This project focuses on analyzing Blinkit data to understand sales performance, product trends, and outlet performance.
-
-Tools Used
-
-- Python / SQL / Excel / Power BI (include only the tools you actually used)
+This project focuses on analyzing Blinkit sales data using Power BI to identify business trends and generate meaningful insights.
 
 Objectives
 
-- Analyze sales performance.
-- Identify product trends.
-- Understand outlet performance.
-- Generate meaningful business insights.
+- Analyze overall sales performance.
+- Understand customer purchasing patterns.
+- Compare outlet performance.
+- Identify popular product categories.
+- Visualize key business metrics.
 
-Key Learnings
+Tools Used
 
-Developed practical skills in data analysis, data visualization, and business insights.
+- Microsoft Power BI
+- Power Query
+- DAX
+
+Dashboard Features
+
+- Sales Overview
+- Item Category Analysis
+- Outlet Performance
+- Customer Ratings
+- Sales Trends
+
+Key Insights
+
+Key business insights are presented through interactive visualizations in the Power BI dashboard.
+
+Project Files
+
+- Power BI Dashboard (.pbix)
+- Dashboard Screenshots
+
+Conclusion
+
+This project demonstrates practical skills in data analysis, data visualization, and business intelligence using Power BI.
